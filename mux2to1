@@ -1,0 +1,10 @@
+module mux2to1(
+    input I0,
+    input I1,
+    input sel,
+    output Y
+);
+    //If not sel then I0 if sel then I1
+    assign Y = (I0 & ~sel) | (I1 & sel);
+
+endmodule
